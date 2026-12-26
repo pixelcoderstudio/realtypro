@@ -1,0 +1,138 @@
+/**
+ * Demo development / project directory. Prices, statuses and completion
+ * dates are illustrative sample content.
+ */
+import { PHOTOS, STOCK_ARCH } from "../assets/images";
+
+export const developments = [
+  {
+    id: "dev-marina-crescent",
+    name: "Marina Crescent",
+    developer: "Aurelia Developments",
+    location: "Dubai, United Arab Emirates",
+    city: "Dubai",
+    type: "Luxury residential",
+    status: "Under construction",
+    completion: "Q4 2027",
+    units: 128,
+    startingPrice: 1180000,
+    image: PHOTOS.villa,
+    description:
+      "Forty-two waterfront villas and eighty-six sky residences arranged around a private marina, with a residents' club, 60-metre lap pool and a landscaped spine running the length of the site.",
+    highlights: ["Private marina berths", "Residents' club & spa", "Architect: Studio Verde"],
+  },
+  {
+    id: "dev-the-atrium",
+    name: "The Atrium at Nine Elms",
+    developer: "Harwell & Co.",
+    location: "London, United Kingdom",
+    city: "London",
+    type: "Mixed-use",
+    status: "Now selling",
+    completion: "Q2 2027",
+    units: 214,
+    startingPrice: 865000,
+    image: STOCK_ARCH[2],
+    description:
+      "A mixed-use scheme of 214 homes above a public garden square, with a double-height entrance hall, co-working floors and a riverside restaurant pavilion.",
+    highlights: ["Garden square", "Concierge & screening room", "Nine minutes to the West End"],
+  },
+  {
+    id: "dev-cedar-yard",
+    name: "Cedar Yard",
+    developer: "Northlight Partners",
+    location: "Toronto, Canada",
+    city: "Toronto",
+    type: "Apartment project",
+    status: "Now selling",
+    completion: "Q1 2028",
+    units: 96,
+    startingPrice: 620000,
+    image: STOCK_ARCH[3],
+    description:
+      "Ninety-six family-sized apartments around a planted courtyard, with a timber-framed amenity pavilion and car-free internal streets.",
+    highlights: ["Family-sized layouts", "Car-free courtyard", "Targeting passive-house performance"],
+  },
+  {
+    id: "dev-torre-verde",
+    name: "Torre Verde",
+    developer: "Estudi Martí",
+    location: "Barcelona, Spain",
+    city: "Barcelona",
+    type: "Apartment project",
+    status: "Completed",
+    completion: "Completed 2025",
+    units: 64,
+    startingPrice: 780000,
+    image: PHOTOS.apartment,
+    description:
+      "A completed residential tower with deep planted balconies, cross-ventilated apartments and a rooftop pool overlooking the Mediterranean.",
+    highlights: ["Completed & occupied", "Planted deep balconies", "Rooftop pool"],
+  },
+  {
+    id: "dev-haven-villas",
+    name: "Haven Villas",
+    developer: "Coastline Estates",
+    location: "Abu Dhabi, United Arab Emirates",
+    city: "Abu Dhabi",
+    type: "Villa community",
+    status: "Off-plan",
+    completion: "Q3 2028",
+    units: 42,
+    startingPrice: 2450000,
+    image: STOCK_ARCH[6],
+    description:
+      "Forty-two beachfront villas set in mangrove landscaping, each with a private pool, shaded courtyard and direct access to a two-kilometre beach.",
+    highlights: ["Beachfront plots", "Mangrove landscaping", "Private pools"],
+  },
+  {
+    id: "dev-meridian-quarter",
+    name: "Meridian Quarter",
+    developer: "Meridian Group",
+    location: "Singapore",
+    city: "Singapore",
+    type: "Commercial",
+    status: "Under construction",
+    completion: "Q1 2027",
+    units: 36,
+    startingPrice: 2100000,
+    image: STOCK_ARCH[8],
+    description:
+      "Grade-A office floors and street-level retail in a terraced building designed to bring daylight deep into every floorplate.",
+    highlights: ["Grade-A office", "Terraced sky gardens", "Direct MRT connection"],
+  },
+  {
+    id: "dev-maison-lumiere",
+    name: "Maison Lumière",
+    developer: "Atelier Rive Gauche",
+    location: "Paris, France",
+    city: "Paris",
+    type: "Luxury residential",
+    status: "Now selling",
+    completion: "Q4 2026",
+    units: 28,
+    startingPrice: 1650000,
+    image: STOCK_ARCH[5],
+    description:
+      "Twenty-eight restored and reimagined apartments around a planted courtyard, with a wellness floor and a discreet residents' entrance.",
+    highlights: ["Restored courtyard building", "Wellness floor", "Concierge"],
+  },
+  {
+    id: "dev-orchard-gardens",
+    name: "Orchard Gardens",
+    developer: "Straits Development",
+    location: "Kuala Lumpur, Malaysia",
+    city: "Kuala Lumpur",
+    type: "Villa community",
+    status: "Off-plan",
+    completion: "Q2 2028",
+    units: 54,
+    startingPrice: 385000,
+    image: PHOTOS.townhouse,
+    description:
+      "Fifty-four garden villas wrapped in tropical planting, with rainwater harvesting, shaded walkways and a residents' greenhouse.",
+    highlights: ["Tropical landscaping", "Rainwater harvesting", "Residents' greenhouse"],
+  },
+];
+
+export const getDevelopment = (id) => developments.find((d) => d.id === id);
